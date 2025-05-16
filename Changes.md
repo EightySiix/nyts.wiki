@@ -53,3 +53,56 @@
       - *Looting*: Now works in off-hand.  
       - *Mending*: Improved and compatible with Unbreaking Bow.  
       - *Piercing*: Now compatible with Bow.
+
+## ⚙️ General Changes
+
+1. **Anti-Xray Implemented**  
+   Prevents cheating by hiding valuable ores from Xray mods.
+
+2. **Zombies Always Pick Up Items**  
+   Helps prevent them from despawning.
+
+3. **All Chunks Are Slime Chunks**  
+   More slime spawning everywhere for easier slime farming.
+
+4. **Sugarcane Max Growth Increased to 7**  
+   Taller sugarcane for more farming yield.
+
+5. **Ender Chest Now Has 6 Rows**  
+   More storage space in your Ender Chest.
+
+6. **Nether Portals Can Be Made with Crying Obsidian**  
+   Adds a new way to build Nether portals.
+
+7. **Anvil Repairable with 1 Iron Ingot**  
+   Easier anvil repairs.
+
+8. **Sugarcane Affected by Bone Meal**  
+   Speed up your sugarcane farming with bone meal.
+
+9. **Farmland Trampling Disabled**  
+   Your crops won’t get ruined by running or falling on farmland.
+
+10. **Dispenser Can Dispense Anvils**  
+    Automate dropping anvils with dispensers.
+
+11. **Enchanting Table Can Store Lapis**  
+    No need to carry lapis around while enchanting.
+
+12. **Cows Have 1% Chance to Spawn Aggressive**  
+    Aggressive cows deal 20 damage, watch out!
+
+13. **Villager Breeding Cooldown Decreased to 30 Seconds**  
+    Faster villager population growth.
+
+14. **Zombie Villager Curing Time Reduced to 1-3 Seconds**  
+    Cure zombie villagers super fast.
+
+15. **Ender Dragon HP Buffed to 1000**  
+    A tougher boss fight.
+
+16. **SilkSpawner Enabled**  
+    Pick up mob spawners with Silk Touch.
+
+17. **Infinity Bow Works Without Arrows**  
+    Shoot endlessly without worrying about arrows.
