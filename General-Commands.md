@@ -10,3 +10,13 @@
 `/tpcancel` - To cancel your pending teleport request.
 
 `/warp <location>` To teleport to designated location. (not coords)
+
+### Homes
+
+`/sethome <name>` - Will set a home location where you're currently at.
+
+`/home <name>` - To teleport to your homes.
+
+`/delhome <name>` - To delete home.
+
+- Note that you can only have a maximum of 3 homes.
