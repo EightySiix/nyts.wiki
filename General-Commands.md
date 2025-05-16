@@ -32,7 +32,7 @@ Delete a saved home.
 
 > 📝 You can set up to **3 homes** maximum.
 
-## 💼 Jobs Commands (Jobs Reborn)
+## 💼 Jobs Commands
 
 `/jobs browse`  
 View all available jobs you can join.
@@ -60,7 +60,7 @@ See how much more money you can make before hitting the daily cap.
 
 ---
 
-## 🛒 Shop Commands (QuickShop Hikari)
+## 🛒 Shop Commands
 
 **Create a Shop**  
 `Right-click a chest while holding an item`  
@@ -86,3 +86,71 @@ Find nearby shops selling a specific item.
 > 🧠 Shops use chests to store items.  
 > The item in the chest is what will be sold or bought.  
 > 💸 Keep money in your balance and space in your chest!
+
+## 🛡️ Land Claiming Commands
+
+Land Claim protects your builds from griefing. Use a **wooden shovel** to claim land and control who can interact with it.
+
+---
+
+### 🧱 Basic Claiming
+
+`Right-click with a wooden shovel`  
+Select two opposite corners to create a land claim.
+
+`/claim`  
+Auto-creates a claim around your current position (if you have enough claim blocks).
+
+`/abandonclaim`  
+Delete the claim you're currently standing in.
+
+`/abandonallclaims`  
+Delete **all** your claims.
+
+`/extendclaim`  
+Extend your claim in the direction you're facing.
+
+---
+
+### 🏷️ Trust Commands
+
+`/trust <player>`  
+Give full access to build and interact.
+
+`/untrust <player>`  
+Remove all permissions from a player in this claim.
+
+`/containertrust <player>`  
+Allow use of containers, buttons, levers, etc.
+
+`/accesstrust <player>`  
+Allow use of doors, beds, and basic interaction only.
+
+`/permissiontrust <player>`  
+Let someone grant trust to others in your claim.
+
+---
+
+### 📏 Claim Tools & Info
+
+`/claimslist`  
+See a list of all your claims and their locations.
+
+`/trustlist`  
+Check who has permissions in your current claim.
+
+`/subdivideclaims`  
+Create sub-areas within your claim (great for renting/shared spaces).
+
+`/claimexplosions`  
+Toggle whether explosions are allowed in your claim.
+
+`/ignoreclaims`  
+Temporarily bypass all claims (admin only).
+
+`/claimbook`  
+Gives you an in-game guidebook about claims.
+
+> 📝 Everyone earns **claim blocks** as they play.  
+> 🪵 Use a **wooden shovel** to select corners and protect your land.  
+> 🔒 Claims stop others from breaking, placing, or using things inside without your trust.
